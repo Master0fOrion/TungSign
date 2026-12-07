@@ -4,6 +4,8 @@
 sign with the stylus, press **Send**, and the PC saves a smooth, transparent PNG and puts it on the clipboard,
 ready to paste into Word, a PDF editor or an image.
 
+<table><tr><td align="center"><img src="docs/sign.jpg" width="140" alt="Sign"><br><sub>Sign</sub></td><td align="center"><img src="docs/send.jpg" width="140" alt="Send"><br><sub>Send</sub></td><td align="center"><img src="docs/saved.jpg" width="140" alt="Saved on the PC"><br><sub>Saved on the PC</sub></td><td align="center"><img src="docs/pen.jpg" width="140" alt="Pen"><br><sub>Pen</sub></td><td align="center"><img src="docs/landscape.jpg" width="140" alt="Landscape"><br><sub>Landscape</sub></td></tr></table>
+
 * Pen width (fine / medium / bold), blue or black ink, optional signature line
 * Undo, Clear; 5-way: left = undo, center = send
 * Smoothing on the PC (spline through the pen points, speed-dependent width)
