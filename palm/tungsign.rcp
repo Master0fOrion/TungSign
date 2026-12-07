@@ -1,0 +1,67 @@
+/* TungSign: resources. Fonts are 4-bit alpha bitmaps (Tahoma, pre-rendered) loaded by render.c. */
+FORM ID 1000 AT (0 0 160 160)
+NOFRAME
+BEGIN
+END
+
+ALERT ID 1001
+ERROR
+BEGIN
+  TITLE "TungSign"
+  MESSAGE "Needs a high-density Palm OS 5 device."
+  BUTTONS "OK"
+END
+
+VERSION ID 1 "1.0"
+
+/* palmOne ARMlet (from the StatusBar SDK sample): reads the Tungsten T3 slider position */
+DATA "ARMC" ID 1 "slider_armlet.dat"
+
+ICON "sign_icon.bmp"
+
+FORM ID 1100 AT (0 0 160 160)
+NOFRAME
+BEGIN
+  TITLE "Sign"
+  BUTTON "Done"  ID 1101 AT (1 146 29 12)
+  BUTTON "Clear" ID 1102 AT (33 146 29 12)
+  BUTTON "Undo"  ID 1103 AT (65 146 29 12)
+  BUTTON "Pen"   ID 1104 AT (97 146 23 12)
+  BUTTON "Send"  ID 1105 AT (127 146 31 12)
+END
+
+FORM ID 1200 AT (2 58 156 98)
+MODAL
+SAVEBEHIND
+DEFAULTBTNID 1209
+BEGIN
+  TITLE "Pen"
+  LABEL "Width:" AUTOID AT (4 18) FONT 1
+  PUSHBUTTON "Fine"  ID 1201 AT (42 17 36 12) GROUP 1
+  PUSHBUTTON "Med"   ID 1202 AT (PREVRIGHT+1 PREVTOP 36 12) GROUP 1
+  PUSHBUTTON "Bold"  ID 1203 AT (PREVRIGHT+1 PREVTOP 36 12) GROUP 1
+  LABEL "Ink:" AUTOID AT (4 36) FONT 1
+  PUSHBUTTON "Blue"  ID 1204 AT (42 35 54 12) GROUP 2
+  PUSHBUTTON "Black" ID 1205 AT (PREVRIGHT+1 PREVTOP 55 12) GROUP 2
+  LABEL "Line:" AUTOID AT (4 54) FONT 1
+  PUSHBUTTON "On"    ID 1206 AT (42 53 54 12) GROUP 3
+  PUSHBUTTON "Off"   ID 1207 AT (PREVRIGHT+1 PREVTOP 55 12) GROUP 3
+  BUTTON "OK"     ID 1208 AT (4 81 AUTO 12)
+  BUTTON "Cancel" ID 1209 AT (PREVRIGHT+5 PREVTOP AUTO 12)
+END
+
+ALERT ID 1002
+CONFIRMATION
+BEGIN
+  TITLE "Send Signature"
+  MESSAGE "Send the signature to the PC? It will be saved as PNG and copied to the clipboard."
+  BUTTONS "Send" "Cancel"
+END
+
+ALERT ID 1003
+INFORMATION
+BEGIN
+  TITLE "Signature"
+  MESSAGE "^1"
+  BUTTONS "OK"
+END
